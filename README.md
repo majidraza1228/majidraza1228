@@ -2,11 +2,24 @@
   <img src="assets/banner.svg" alt="AI Engineer and Agent Builder — LLM applications, agent workflows, and evaluation tools" width="100%" />
 </p>
 
-I build LLM-powered applications, automations, and agent workflows, with a background in software solutions architecture.
+I’m **Syed M Raza**, a software architect building LLM-powered applications, automations, and agent workflows.
 
-My focus is on turning AI ideas into useful software: clear system design, structured outputs, and evaluations that make behavior measurable.
+My current work connects three areas: finding answers in company knowledge, moving software from specification to reviewed code, and coordinating specialist AI skills.
 
-### Featured projects
+### What I’m building
+
+**[Enterprise Search](https://github.com/majidraza1228/enterpise-search)** — Find answers in company documents, with citations back to the source. The project combines hybrid retrieval, reranking, and citation checks in a FastAPI and LangGraph pipeline.  
+[Explore the architecture and setup](https://github.com/majidraza1228/enterpise-search#architecture)
+
+**[Software Factory](https://github.com/majidraza1228/software-factory)** — Move a written specification through planning, test writing, implementation, and review to a pull request. The workflow uses isolated agents, worktrees, and automated quality gates, with human PR review.  
+[Follow one ticket through the workflow](https://github.com/majidraza1228/software-factory/blob/main/docs/WALKTHROUGH.md)
+
+**[AI Product Team / AI Engineer Squad](https://github.com/majidraza1228/ai-proudct-team)** — A personal team of reusable Claude Code skills: a coordinator, Claude, OpenAI, and Copilot specialists, and a research agent. It supports cross-platform AI engineering research and learning.  
+[Meet the specialists and try the skills](https://github.com/majidraza1228/ai-proudct-team#the-team)
+
+These are evolving projects; each repository documents its scope and how to get started.
+
+### Supporting tools
 
 | Project | Focus |
 | --- | --- |
@@ -16,9 +29,9 @@ My focus is on turning AI ideas into useful software: clear system design, struc
 
 ### What I work with
 
-**AI & agents** · LLM applications · Tool use · Structured outputs · Agent evaluation  
+**AI & agents** · RAG · LangGraph · Tool use · Structured outputs · Agent evaluation  
 **Backend** · Python · FastAPI · Flask  
-**Data** · PostgreSQL · SQLite  
+**Data** · PostgreSQL · SQLite · Qdrant  
 **Developer tools** · GitHub · Codex · Claude · GitHub Copilot
 
 ### Connect
